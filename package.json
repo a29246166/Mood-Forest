@@ -1,0 +1,17 @@
+{
+  "name": "mood-forest",
+  "version": "0.1.0",
+  "description": "A mood-tracking web app that visualizes emotional patterns as a growing forest",
+  "main": "server/app.js",
+  "scripts": {
+    "start": "node server/app.js",
+    "test": "node --test server/services/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

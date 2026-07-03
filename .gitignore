@@ -1,0 +1,10 @@
+# 依賴套件（用 npm install 重建，不上傳）
+node_modules/
+
+# 本機資料庫檔案（每個環境有自己的資料，不上傳）
+server/db/*.db
+server/db/*.db-journal
+
+# 系統與編輯器雜項
+.DS_Store
+*.log
